@@ -1,3 +1,4 @@
+[https://github.com/juanfrans/notes/wiki/Basic-Commands-(Terminal)](https://github.com/juanfrans/notes/wiki/Basic-Commands-(Terminal))
 
 ### Navigating in the Terminal
 * `ctrl+A` - moves to start of line.
