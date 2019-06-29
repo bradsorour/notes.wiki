@@ -60,36 +60,31 @@ What if you want to find all the phone numbers in a specific file? Try this comm
 
 Each of the[0-9] wild cards matches any character in the range specified in brackets. You can use ranges such as[1-3] to limit your search to specific strings. This works for letters, too:[a-n] matches any lowercase character from a to n.You can build your own range with sets of characters—for example, [aeiou] will match only vowels.
 
+## Recording console output
 
-
-Recording console output
-You can use the script command to record terminal output:
-
-From http://man7.org/linux/man-pages/man1/script.1.html
+You can use the `script` command to record terminal output (http://man7.org/linux/man-pages/man1/script.1.html)
 
 For a list of commands type:
 
-man script
+`$ man script`
 
 
+```
 $ script output.txt
 Script started, file is output.txt
-
-$ ls
-output.txt  testfile.txt  foo.txt
 
 $ exit
 exit
 Script done, file is output.txt
+```
 
-
-Find (and kill) process locking on port 8080
+## Find (and kill) process locking on port 8080
 
 Find:
 
-$ sudo lsof -i :8080
+`$ sudo lsof -i :8080`
 
 
 Kill:
 
-$ sudo kill -9 <PID>
+`$ sudo kill -9 <PID>`
