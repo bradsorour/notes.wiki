@@ -13,3 +13,16 @@
 | `ZZ` | Write current file, if modified, and exit. |
 | `ZQ` | Quit current file and exit (same as ":q!"). |
 
+## Editing a file
+
+| Command  | Description |
+| ------------- | ------------- |
+| `:e[dit]` | Edit the current file. This is useful to re-edit the current file, when it has been changed outside of Vim. |
+| `:e[dit]!` | Edit the current file always. Discard any changes to the current buffer. This is useful if you want to start all over again. |
+
+
+
+
+:e[dit] {file}	Edit {file}.
+:e[dit]! {file}	Edit {file} always. Discard any changes to the current buffer.
+gf	Edit the file whose name is under or after the cursor. Mnemonic: "goto file".
