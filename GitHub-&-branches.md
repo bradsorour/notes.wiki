@@ -111,6 +111,7 @@ If you want to apply one of the older stashes in the list, you can specify it by
 
 If you don’t specify a stash, Git assumes the most recent stash and tries to apply it.
 
+You can also run `$ git stash pop` to apply the stash and then immediately drop it from your stack.
 
 ## Delete a branch 
 
