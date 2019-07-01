@@ -20,6 +20,7 @@ You can see all branches created by using:
 
 `$ git branch -a`
 
+
 ## To switch branches
 
 `$ git checkout [branch_name]`
@@ -33,6 +34,7 @@ Which will show :
 
   master_clean
 ```
+
 
 ## Add a new remote for your branch
 
@@ -61,6 +63,33 @@ Update your branch when the original branch from official repository has been up
 Then you need to apply to merge changes, if your branch is derivated from develop you need to do:
 
 `$ git merge [name_of_your_remote]/develop`
+
+
+## Updating a feature branch
+First, update your local master branch.
+
+`$ git checkout master`
+
+Fetch the remote, bringing the branches and their commits from the remote repository. You can use the -p, --prune option to delete any remote-tracking references that no longer exist in the remote. Commits to master will be stored in a local branch, remotes/origin/master
+
+`$ git fetch -p origin`
+
+Merge the changes from origin/master into your local master branch. This brings your master branch in sync with the remote repository, without losing your local changes. If your local branch didn't have any unique commits, Git will instead perform a "fast-forward".
+
+`$ git merge origin/master`
+
+Check out the branch you want to merge into.
+
+`$ git checkout <feature-branch>`
+
+Merge your (now updated) master branch into your feature branch to update it with the latest changes from your team.
+
+`$ git merge master`
+
+This only updates your local feature branch. To update it on GitHub, push your changes.
+
+`$ git push origin <feature-branch>`
+
 
 ## Delete a branch 
 
