@@ -78,7 +78,7 @@ Merge the changes from origin/master into your local master branch. This brings 
 
 `$ git merge origin/master`
 
-Check out the branch you want to merge into.
+Checkout the branch you want to merge into.
 
 `$ git checkout <feature-branch>`
 
