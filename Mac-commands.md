@@ -1,7 +1,7 @@
 ## Take a screenshot
 * Shift-Command (⌘)-5 (window portion)
-* Shift-Command (⌘)-3 (full screen)
-* Shift-Command (⌘)-7 (resizable)
+* Shift-Command (⌘)-4 (resizable crosshair)
+* Shift-Command (⌘)-3 (entire screen)
 
 ## Go to Desktop
 Command (⌘)-F3 
