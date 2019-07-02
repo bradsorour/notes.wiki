@@ -137,7 +137,7 @@ If you want create a new branch:
 `$ git branch <name_of_your_new_branch>`
 
 
-## Out of sync branch 
+## Out-of-sync branch 
 
 Type `Command (⌘)-T` in IDE to get any branch changes.
 
