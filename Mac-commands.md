@@ -1,5 +1,6 @@
 ## Take a screenshot
 * Shift-Command (⌘)-5 
+* Shift-Command (⌘)-3 
 
 ## Go to Desktop
-Shift-Command (⌘)-F3 
+Command (⌘)-F3 
