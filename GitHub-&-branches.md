@@ -139,7 +139,7 @@ If you want create a new branch:
 
 ## Out-of-sync branch 
 
-Type `Command (⌘)-T` in IDE to get any branch changes.
+Type `Command (⌘)-T` in IDE to get any branch changes. Apply their changes.
 
 Fetch from the origin: `$ git fetch --all`
 
