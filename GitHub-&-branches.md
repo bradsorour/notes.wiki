@@ -136,3 +136,23 @@ If you want create a new branch:
 
 `$ git branch <name_of_your_new_branch>`
 
+
+## Out of sync branch 
+
+Type Cmd-T in IDE to get any branch changes.
+
+To fetch from the origin:
+
+`$ git fetch --all`
+
+Reset the HEAD:
+
+`$ git reset --hard origin/RIA-1154-send-decision-and-reasons`
+
+Check the log
+
+`$ git log`
+
+Build
+
+`$ gradlew clean test`
