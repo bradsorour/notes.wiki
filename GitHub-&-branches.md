@@ -141,18 +141,10 @@ If you want create a new branch:
 
 Type `Command (⌘)-T` in IDE to get any branch changes.
 
-Fetch from the origin:
+Fetch from the origin: `$ git fetch --all`
 
-`$ git fetch --all`
+Reset the HEAD: `$ git reset --hard origin/RIA-1154-send-decision-and-reasons`
 
-Reset the HEAD:
+Check the log: `$ git log`
 
-`$ git reset --hard origin/RIA-1154-send-decision-and-reasons`
-
-Check the log:
-
-`$ git log`
-
-Re-build the project:
-
-`$ ./gradlew clean test`
+Re-build the project: `$ ./gradlew clean test`
