@@ -8,11 +8,11 @@ Pull the changes from upstream. Your master needs to be up to date.
 
 Create the branch on your local machine and switch in this branch:
 
-`$ git checkout -b [name_of_your_new_branch]`
+`$ git checkout -b <name_of_new_branch>`
 
 Push the branch on github:
 
-`$ git push origin [name_of_your_new_branch]`
+`$ git push origin <name_of_new_branch>`
 
 When you want to commit something in your branch, be sure to be in your branch. Add -u parameter to set upstream.
 
@@ -23,7 +23,7 @@ You can see all branches created by using:
 
 ## To switch branches
 
-`$ git checkout [branch_name]`
+`$ git checkout <branch_name>`
 
 Which will show :
 
@@ -38,7 +38,7 @@ Which will show :
 
 ## Add a new remote for your branch
 
-`$ git remote add [name_of_your_remote] [name_of_your_new_branch]`
+`$ git remote add <name_of_your_remote> <name_of_your_new_branch>`
 
 Push changes from your commit into your branch
 
