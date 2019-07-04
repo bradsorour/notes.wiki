@@ -148,3 +148,17 @@ Reset the HEAD: `$ git reset --hard origin/RIA-1154-send-decision-and-reasons`
 Check the log: `$ git log`
 
 Re-build the project: `$ ./gradlew clean test`
+
+
+## Squashing (and rebasing) 
+
+This is performed to affect additional changes to/after a pull request (i.e. after recommendations from other devs)
+
+`$ git rebase -i origin/RIA-927-skeleton-argument-message~2 RIA-927-skeleton-argument-message`
+
+* The `-i` above brings up interactive mode. Replace `pick` with `s` in the editor to denote `squash`. 
+* The `~2` above denotes using the 2nd commit.
+
+To force the push, use the `+` with the following command
+
+`$ git push origin +RIA-927-skeleton-argument-message`
