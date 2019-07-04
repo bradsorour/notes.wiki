@@ -8,11 +8,11 @@ Pull the changes from upstream. Your master needs to be up to date.
 
 Create the branch on your local machine and switch in this branch:
 
-`$ git checkout -b <name_of_new_branch>`
+`$ git checkout -b [name_of_new_branch]`
 
 Push the branch on github:
 
-`$ git push origin <name_of_new_branch>`
+`$ git push origin [name_of_new_branch]`
 
 When you want to commit something in your branch, be sure to be in your branch. Add -u parameter to set upstream.
 
@@ -23,7 +23,7 @@ You can see all branches created by using:
 
 ## To switch branches
 
-`$ git checkout <branch_name>`
+`$ git checkout [branch_name]`
 
 Which will show :
 
@@ -38,7 +38,7 @@ Which will show :
 
 ## Add a new remote for your branch
 
-`$ git remote add <name_of_your_remote> <name_of_your_new_branch>`
+`$ git remote add [name_of_your_remote] [name_of_your_new_branch]`
 
 Push changes from your commit into your branch
 
@@ -80,7 +80,7 @@ Merge the changes from origin/master into your local master branch. This brings 
 
 Checkout the branch you want to merge into.
 
-`$ git checkout <feature-branch>`
+`$ git checkout [feature-branch]`
 
 Merge your (now updated) master branch into your feature branch to update it with the latest changes from your team.
 
@@ -88,7 +88,7 @@ Merge your (now updated) master branch into your feature branch to update it wit
 
 This only updates your local feature branch. To update it on GitHub, push your changes.
 
-`$ git push origin <feature-branch>`
+`$ git push origin [feature-branch]`
 
 ## Stashing
 Stashing takes the dirty state of your working directory — that is, your modified tracked files and staged changes — and saves it on a stack of unfinished changes that you can reapply at any time. This is useful when you want to switch branches for a bit to work on something else. The problem is, you don’t want to do a commit of half-done work just so you can get back to this point later. 
@@ -134,7 +134,7 @@ If you want to change default branch, it's so easy with github, in your fork go 
 
 If you want create a new branch:
 
-`$ git branch <name_of_your_new_branch>`
+`$ git branch [name_of_your_new_branch]`
 
 
 ## Out-of-sync branch 
@@ -143,7 +143,7 @@ Type `Command (⌘)-T` in IDE to get any branch changes. Apply their changes.
 
 Fetch from the origin: `$ git fetch --all`
 
-Reset the HEAD: `$ git reset --hard origin/RIA-1154-send-decision-and-reasons`
+Reset the HEAD: `$ git reset --hard origin/[name_of_branch]`
 
 Check the log: `$ git log`
 
@@ -154,11 +154,11 @@ Re-build the project: `$ ./gradlew clean test`
 
 This is performed to affect additional changes to/after a pull request (i.e. after recommendations from other devs)
 
-`$ git rebase -i origin/RIA-927-skeleton-argument-message~2 RIA-927-skeleton-argument-message`
+`$ git rebase -i origin/[name_of_branch]~2 [name_of_branch]`
 
 * The `-i` above brings up interactive mode. Replace `pick` with `s` in the editor to denote `squash`. 
 * The `~2` above denotes using the 2nd commit.
 
 To force the push, use the `+` with the following command
 
-`$ git push origin +RIA-927-skeleton-argument-message`
+`$ git push origin +[name_of_branch]`
