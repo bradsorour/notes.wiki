@@ -13,6 +13,8 @@ The current feature branch contains a merge commit (we are trying to avoid ~ mak
 `$ git pull --ff-only`
 		
 ### 2. Create a new local feature branch 'RIA-1540-1544-overview-tabs'
+Ensure the feature branch includes the Jira ticket name
+
 `$ git checkout -b RIA-1540-1544-overview-tabs`
 	
 
@@ -29,3 +31,12 @@ _Go ahead and make changes as per 'feature/RIA-1540-1544-overview_tabs'_
 `$ git push origin RIA-1540-1544-overview-tabs`
 		
 ### 6. Create a PR (pull request) in GitHub
+
+
+***
+
+### Make sure of the following:
+
+1. Ensure that the `commit -m "message"` contains the Jira ticket name 
+2. Ensure that the GitHub PR (Pull Request) name has the Jira ticket name in front
+3. When putting the story into code review, put the GitHub PR link in the Jira ticket (in the comments section)
