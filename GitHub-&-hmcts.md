@@ -37,6 +37,6 @@ _Go ahead and make changes as per 'feature/RIA-1540-1544-overview_tabs'_
 
 ### Make sure of the following:
 
-1. Ensure that the `commit -m "message"` contains the Jira ticket name _and a meaningful message!_ 
+1. Ensure that the `commit -m "message"` contains the Jira ticket name _and a meaningful message of the changes committed!_ 
 2. Ensure that the GitHub PR (Pull Request) name has the Jira ticket name in front
 3. When putting the story into code review, put the GitHub PR link in the Jira ticket (in the comments section)
