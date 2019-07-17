@@ -162,3 +162,21 @@ This is performed to affect additional changes to/after a pull request (i.e. aft
 To force the push, use the `+` with the following command
 
 `$ git push origin +[name_of_branch]`
+
+### Squashing (and rebasing) exercise (done with Ravi)
+In this example, there was a conflict with the `application.yaml` file, which needed to be resolved. Multiple commits on this branch were squashed during the process.
+
+Inside the `RIA-1568` branch we performed the following steps:
+
+1.  `$ git fetch` 
+2.  `$ git status`
+3.  `$ git log` This listed all the commits for this branch (6 in total)
+4.  `$ git rebase -i HEAD~6`
+5.  `$ git log`
+6.  `$ git fetch --all`
+7.  `$ git reset --hard origin/master` 
+8.  `$ git cherry-pick <hash of squashed commit>`
+9.  `$ git status`
+10. `$ git cherry-pick --continue`
+11. `$ git log`
+12. `$ git push origin RIA-1568 --force`
