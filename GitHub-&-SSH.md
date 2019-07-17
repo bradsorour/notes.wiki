@@ -23,3 +23,26 @@ The remote repository should have the following format:
 origin git@github.com:hmcts/ia-ccd-e2e-tests.git (fetch)
 origin git@github.com:hmcts/ia-ccd-e2e-tests.git (push)
 ```
+
+### Adding your SSH key to the ssh-agent
+
+If you don't want to add your passphrase every time, then add the SSH key to the ssh-agent.
+
+1. Start the ssh-agent in the background
+```
+$ eval "$(ssh-agent -s)"
+> Agent pid 59566
+```
+
+2. If you're using macOS Sierra 10.12.2 or later (currently on macOS Mojave 10.14.5), you will need to modify your `~/.ssh/config` file to automatically load keys into the ssh-agent and store passphrases in your keychain.
+```
+Host *
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_rsa
+```
+
+3. Add your SSH private key to the ssh-agent and store your passphrase in the keychain.
+```
+$ ssh-add -K ~/.ssh/id_rsa
+``` 
