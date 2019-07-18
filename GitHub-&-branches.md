@@ -152,7 +152,9 @@ Re-build the project: `$ ./gradlew clean test`
 
 ## Rebasing 
 
-Rebasing takes the commits of a branch and appends them to the commits of a different branch.
+Rebasing takes the commits of a branch and appends them to the commits of a different branch. So git’s rebase command reapplies your changes onto another branch. As opposed to merging, which pulls the differences from the other branch into yours, _rebasing switches your branch’s base to the other branch’s position and walks through your commits one by one to apply them again_.
+
+Git’s rebase command temporarily rewinds the commits on your current branch, pulls in the commits from the other branch and reapplies the rewinded commits back on top. By switching the current, this bases the current branch onto the other branch.
 
 `$ git rebase master [other_branch]`
 
