@@ -173,6 +173,9 @@ $ git add <file-name>
 $ git rebase --continue
 ```
 
+When you’re working on a feature branch and you need changes from the main master branch, it's best to use rebase. Merge can be used when you want to merge a feature branch back into your master branch.
+ 
+
 ## Squashing (and rebasing) 
 
 This is performed to affect additional changes to/after a pull request (i.e. after recommendations from other devs)
