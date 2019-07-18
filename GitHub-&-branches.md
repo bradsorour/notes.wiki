@@ -150,6 +150,22 @@ Check the log: `$ git log`
 Re-build the project: `$ ./gradlew clean test`
 
 
+## Rebasing 
+
+Rebasing takes the commits of a branch and appends them to the commits of a different branch.
+
+`$ git rebase master [other_branch]`
+
+or
+
+`$ git rebase master`
+
+Both above commands lead to the same result. The latter example assumes you are in the `other_branch` already. After rebasing you are automatically in `other_branch` branch. 
+
+The technical syntax for rebase is `$ git rebase [<upstream>] [<branch>]`
+
+
+
 ## Squashing (and rebasing) 
 
 This is performed to affect additional changes to/after a pull request (i.e. after recommendations from other devs)
