@@ -164,7 +164,12 @@ Both above commands lead to the same result. The latter example assumes you are 
 
 The technical syntax for rebase is `$ git rebase [<upstream>] [<branch>]`
 
+In case of conflict, git rebase will stop at the first problematic commit and leave conflict markers in the tree. You can use `git diff `to locate the markers (<<<<<<) and make edits to resolve the conflict. For each file you edit, you need to tell Git that the conflict has been resolved with the following commands:
 
+```
+$ git add <file-name>
+$ git rebase --continue
+```
 
 ## Squashing (and rebasing) 
 
