@@ -14,6 +14,10 @@ Push the branch on github:
 
 `$ git push origin [name_of_new_branch]`
 
+or
+
+`$ git push --set-upstream origin [name_of_new_branch]`
+
 When you want to commit something in your branch, be sure to be in your branch. Add -u parameter to set upstream.
 
 You can see all branches created by using:
