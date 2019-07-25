@@ -25,6 +25,11 @@ You can see all branches created by using:
 `$ git branch -a`
 
 
+## Creating a new (local) branch from a remote branch
+
+`$ git checkout -b test <name of remote>/test`
+
+
 ## To switch branches
 
 `$ git checkout [branch_name]`
