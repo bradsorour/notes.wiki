@@ -221,7 +221,7 @@ In this example, there were 22 commits in my PR. We reduced all to a single comm
 
 1. `$ git fetch origin` - to get the updated changes from master
 2. `$ git log` - so show all the changes
-3. Select the most recent commit (copy the most recent commit hash (6bbb5...) from the git log)
+3. Select and copy the most recent commit hash (6bbb5...) from the git log
 4. `$ git reset --hard origin/master`
 5. `$ git cherry-pick <most recent commit hash 6bbb5...>`
 6. `$ git push origin <branch name> --force`
