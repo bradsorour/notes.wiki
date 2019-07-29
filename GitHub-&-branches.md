@@ -216,7 +216,7 @@ Inside the `RIA-1568` branch we performed the following steps:
 11. `$ git log`
 12. `$ git push origin RIA-1568 --force`
 
-### Squashing (reducing commits) exercise (done with Marcin)
+### Reducing commits (exercise done with Marcin)
 In this example, there were 22 commits in my PR. We reduced all to a single commit by the following:
 
 1. `$ git fetch origin` - to get the updated changes from master
