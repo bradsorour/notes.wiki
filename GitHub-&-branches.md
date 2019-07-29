@@ -215,3 +215,16 @@ Inside the `RIA-1568` branch we performed the following steps:
 10. `$ git cherry-pick --continue`
 11. `$ git log`
 12. `$ git push origin RIA-1568 --force`
+
+### Squashing (reducing commits) exercise (done with Marcin)
+In this example, there were 22 commits in my PR. We reduced all to a single commit by the following:
+
+1. `$ git fetch origin` - to get the updated changes from master
+2. `$ git log` - so show all the changes
+3. Select the most recent commit (copy the most recent commit hash (6bbb5...) from the git log)
+4. `$ git reset --hard origin/master`
+5. `$ git cherry-pick <most recent commit hash 6bbb5...>`
+6. `$ git push origin <branch name> --force`
+7. Run the e2e tests
+
+
