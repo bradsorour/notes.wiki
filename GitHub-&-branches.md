@@ -122,6 +122,10 @@ If you don’t specify a stash, Git assumes the most recent stash and tries to a
 
 You can also run `$ git stash pop` to apply the stash and then immediately drop it from your stack.
 
+To delete all your git stashes at once:
+
+`$ git stash clear`
+
 ## Delete a branch 
 
 On your local filesystem:
