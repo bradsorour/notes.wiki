@@ -252,3 +252,20 @@ In this example, we reduce my commits on the same branch (squashing into a singl
 3.  In interactive mode (FROM THE BOTTOM UP) replace `pick` with `f`
 4.  `$ git push origin +RIA-1568`
 
+### Squashing (and rebasing) exercise (done with Marcin)
+Inside the `RIA-1568` branch we performed the following steps
+
+1.  * `$ git fetch --all`
+5.  * `$ git log`
+6.  * copy all the hashes 
+7.  * `$ git reset --hard origin/master` 
+8.  In IntelliJ, select `VCS` -> `Git` -> `Merge Changes` (IMPORTANT, be sure to check: `No commit` and `Squash commit` ~ this denotes rebasing)
+9.  This will merge 'rebase' the previous branch's changed
+10. `$ git commit -m "RIA-437 merge"`
+8.  * `$ git cherry-pick <hash of squashed commit>` - this will import your recent changes
+11. Resolve conflicts VCS -> Git -> Resolve Conflicts...
+12. Inside IntelliJ, select >><<All
+9.  `$ git status`
+10. `$ git commit -m "RIA-438 notify home office"
+11. `$ git log`
+12. * `$ git push origin +RIA-438-notify-home-office`
