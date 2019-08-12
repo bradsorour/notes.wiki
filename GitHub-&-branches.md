@@ -249,6 +249,6 @@ In this example, we reduce my commits on the same branch (squashing into a singl
 
 1.  `$ git log` This listed all the commits for this branch (6 in total)
 2.  `$ git rebase -i HEAD~6`
-3.  In interactive mode (FROM THE BOTTOM UP) replace 'pick' with 'f'
+3.  In interactive mode (FROM THE BOTTOM UP) replace `pick` with `f`
 4.  `$ git push origin +RIA-1568`
 
