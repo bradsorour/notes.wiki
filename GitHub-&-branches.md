@@ -212,6 +212,7 @@ Inside the `RIA-1568` branch we performed the following steps:
 3.  `$ git log` This listed all the commits for this branch (6 in total)
 4.  `$ git rebase -i HEAD~6`
 5.  * `$ git log`
+6.  * copy all the hashes 
 6.  * `$ git fetch --all`
 7.  * `$ git reset --hard origin/master` 
 Select Merge (check no commit and squash commits)
