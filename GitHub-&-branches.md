@@ -267,6 +267,6 @@ Inside the `RIA-1568` branch we performed the following steps
 7.  `$ git cherry-pick <hash of squashed commit>` - this will import your recent changes
 8.  Resolve conflicts, in IntellliJ: `VCS -> Git -> Resolve Conflicts...`
 9.  `$ git status`
-10.  `$ git commit -m "RIA-438 notify home office"
+10.  `$ git commit -m "RIA-438 notify home office"`
 11.  `$ git log`
 12.  `$ git push origin +RIA-438-notify-home-office`
