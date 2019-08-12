@@ -212,13 +212,14 @@ Inside the `RIA-1568` branch we performed the following steps:
 3.  `$ git log` This listed all the commits for this branch (6 in total)
 4.  `$ git rebase -i HEAD~6`
 5.  `$ git log`
-6.  `$ git fetch --all`
-7.  `$ git reset --hard origin/master` 
-8.  `$ git cherry-pick <hash of squashed commit>`
+6.  * `$ git fetch --all`
+7.  * `$ git reset --hard origin/master` 
+Select Merge (check no commit and squash commits)
+8.  * `$ git cherry-pick <hash of squashed commit>`
 9.  `$ git status`
 10. `$ git cherry-pick --continue`
 11. `$ git log`
-12. `$ git push origin RIA-1568 --force`
+12. * `$ git push origin RIA-1568 --force`
 
 ### Reducing commits (exercise done with Marcin)
 In this example, there were 22 commits in my PR. We reduced all to a single commit by the following:
