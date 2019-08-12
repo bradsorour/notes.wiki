@@ -256,7 +256,7 @@ In this example, we reduce my commits on the same branch (squashing into a singl
 4.  `$ git push origin +RIA-1568`
 
 ### Squashing (and rebasing) exercise (done with Marcin)
-Inside the `RIA-1568` branch we performed the following steps
+Inside the `RIA-438-notify-home-office` branch we performed the following:
 
 1.  `$ git fetch --all`
 2.  `$ git log`
