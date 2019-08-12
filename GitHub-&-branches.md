@@ -255,7 +255,7 @@ In this example, we reduce my commits on the same branch (squashing into a singl
 3.  In interactive mode (FROM THE BOTTOM UP) replace `pick` with `f`
 4.  `$ git push origin +RIA-437-notify-legal-representative`
 
-### Squashing (and rebasing) exercise (done with Marcin)
+### Rebasing exercise (done with Marcin)
 Inside the `RIA-438-notify-home-office` branch we performed the following:
 
 1.  `$ git fetch --all`
