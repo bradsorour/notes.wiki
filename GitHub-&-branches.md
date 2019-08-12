@@ -248,12 +248,12 @@ In this example, there were 29 commits in my PR. We reduced all to a single comm
 ***
 
 ### Squashing (reducing) my no. commits 
-In this example, we reduce my commits on the same branch (squashing into a single commit).
+In this example, we reduce my commits on the same branch (squashing into a single commit):
 
 1.  `$ git log` This listed all the commits for this branch (6 in total)
 2.  `$ git rebase -i HEAD~6`
 3.  In interactive mode (FROM THE BOTTOM UP) replace `pick` with `f`
-4.  `$ git push origin +RIA-1568`
+4.  `$ git push origin +RIA-437-notify-legal-representative`
 
 ### Squashing (and rebasing) exercise (done with Marcin)
 Inside the `RIA-438-notify-home-office` branch we performed the following:
