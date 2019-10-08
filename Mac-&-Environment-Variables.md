@@ -14,6 +14,10 @@ This will open the .bash_profile file in the terminal.
 
 `LDNTRNML010087:~ brad.sorour$ nano .bash_profile`
 
+Alternatively,
+
+`LDNTRNML010087:~ brad.sorour$ vim ~/.bash_profile`
+
 This will open the .bash_profile file in the terminal. Note: If there is no file named .bash_profile, then this above nano command will create a new file named .bash_profile .
 
 Now move to the end of the file, go to the next line. Now add the desired environment variables using export command as we did before.
