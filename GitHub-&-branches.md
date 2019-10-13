@@ -30,9 +30,9 @@ You can see all branches created by using:
 `$ git checkout -b test <name of remote>/test`
 
 
-## Creating a new (remote) branch from a local
+## Creating a new (remote) branch from local
 
-Create a new repository in GitHub by clicking Repositories -> New and copy the repository URL. Then run the following commands:
+Create a new repository in GitHub by clicking `Repositories -> New` and copy the repository URL. Then run the following commands:
 
 `$ git init`
 
