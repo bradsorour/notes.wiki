@@ -3,8 +3,7 @@
 
 * Login to GitHub and go to `Profile → Settings → SSH and GPG keys`
 * Create a new SSH Key
-* Copy this key to here: `/Users/<user>/.ssh` in a `id_rsa.pub` file
-* -> `$ vim ~/.ssh/id_rsa.pub`
+* Copy this key to here: `/Users/<user>/.ssh/id_rsa` using this command `$ vim ~/.ssh/id_rsa.pub`
 
 ### Update the link to your remote repositories
 
