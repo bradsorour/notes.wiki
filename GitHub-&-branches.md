@@ -44,6 +44,9 @@ Create a new repository in GitHub by clicking `Repositories -> New` and copy the
 
 `$ git push origin master`
 
+If you get an error because `origin` is not available, you may have followed the incorrect order of Git configuration. You may have already added a 'git origin' to your .git configuration. You can change the remote origin in your Git configuration with the following line:
+
+`$ git remote set-url origin <name-of-copied-github-repository-url>`
 
 ## To switch branches
 
