@@ -1,5 +1,9 @@
 **In your github fork, you need to keep your master branch clean (i.e. without any changes). Each time that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your master branch.**
 
+## Cloning a Git repository
+
+`$ git clone git@github.com:hmcts/ia-ccd-definitions.git`
+
 ## Creating a new branch
 
 Pull the changes from upstream. Your master needs to be up to date.
