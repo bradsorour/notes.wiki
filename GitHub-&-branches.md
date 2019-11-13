@@ -312,6 +312,14 @@ Apply the stashed changes:
 
 `$ git stash apply`
 
+Add the stashed changes:
+
+`$ git add .`
+
+Commit the changes:
+
+`$ git commit -m "my changes"`
+
 Squash the latest commit (for cleanliness) in interactive mode:
 
 `$ git rebase -i HEAD~3`
