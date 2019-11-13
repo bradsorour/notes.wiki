@@ -294,20 +294,28 @@ Inside the `RIA-438-notify-home-office` branch we performed the following:
 12.  `$ git push origin +RIA-438-notify-home-office`
 
 ### Collaborating on the same branch (done with Tarun)
-Inside the `RIA-436-2087-submit-hearing-requirements` branch we performed the following:
+Working together on the `RIA-436-2087-submit-hearing-requirements` branch, we performed the following after having made any changes:
 
 Stash your changes:
 
 `$ git stash save "my changes"`
 
-Fetch the latest from the remote repository
+Fetch the latest updates from the remote repository:
 
 `$ git fetch --all`
 
-Reset the head to the remote branch
+Reset the head to the remote branch:
 
 `$ git reset --hard origin/RIA-436-2087-submit-hearing-requirements`
 
-Apply the stash changes
+Apply the stashed changes:
 
 `$ git stash apply`
+
+Squash the commit (for cleanliness):
+
+`$ git rebase -i HEAD~3`
+
+Force push to the remote repository:
+
+`$ git push origin +RIA-436-2087-submit-hearing-requirements`
