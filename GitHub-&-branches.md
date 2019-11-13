@@ -312,7 +312,7 @@ Apply the stashed changes:
 
 `$ git stash apply`
 
-Squash the commit (for cleanliness):
+Squash the latest commit (for cleanliness) in interactive mode:
 
 `$ git rebase -i HEAD~3`
 
