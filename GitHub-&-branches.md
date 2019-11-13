@@ -294,7 +294,7 @@ Inside the `RIA-438-notify-home-office` branch we performed the following:
 12.  `$ git push origin +RIA-438-notify-home-office`
 
 ### Collaborating on the same branch (done with Tarun)
-Working together on the `RIA-436-2087-submit-hearing-requirements` branch, we performed the following after having made any changes:
+Working together on the `RIA-436-2087-submit-hearing-requirements` branch, we performed the following steps after either of us having made any changes:
 
 Stash your changes:
 
