@@ -310,7 +310,7 @@ Reset the head to the remote branch:
 
 Apply the stashed changes:
 
-`$ git stash apply`
+`$ git stash apply` or `git stash apply stash@{0}`
 
 Add the stashed changes:
 
