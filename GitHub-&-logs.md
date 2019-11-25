@@ -16,7 +16,7 @@ Mon Nov 25 16:46:26 2019 +0000 1e39ce4 HEAD@{5} commit: updated merge
 Mon Nov 25 11:15:27 2019 +0000 a408740 HEAD@{6} rebase: checkout a408740
 ```
 
-You can then rebase off a particular commit, like this:
+You can then rebase off a particular commit hash, like this:
 
 `$ git rebase d9ae37a` 
 
@@ -24,6 +24,6 @@ After resolving any conflicts, you will then run the command:
 
 `$ git rebase --continue`
 
-Follow this with a forced push:
+Follow this up with a forced push:
 
 `$ git push origin +RIA-436-2087`
