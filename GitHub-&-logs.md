@@ -1,4 +1,6 @@
-Use the following command to give you a details git commit history:
+## git reflog
+
+Use the following command to give you a detailed git commit history:
 
 `$ git reflog --pretty='%cd %h %gd %gs'`
 
