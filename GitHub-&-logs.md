@@ -1,4 +1,4 @@
-## git reflog
+## $ git reflog
 
 Use the following command to give you a detailed git commit history:
 
