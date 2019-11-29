@@ -2,7 +2,7 @@
 
 ### On master branch
 
-On the `master` branch, pull the changes from upstream. Your master needs to be up to date.
+Pull the changes from upstream. Your master needs to be up to date.
 
 `$ git fetch --all` 
 
@@ -14,7 +14,7 @@ Make a copy of the hashes (for reference) using `$ git log`.
 
 ### On demo branch
 
-On the `demo` branch, Make a copy of the hashes (for reference) using `$ git log`.
+Make a copy of the hashes (for reference) using `$ git log`.
 
 Reset the head to master (i.e. the latest changes)
 
