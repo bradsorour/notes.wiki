@@ -20,7 +20,7 @@ Reset the head to master to effect the latest changes on master.
 
 `$ git reset --hard origin/master`
 
-Cherry-pick any changes on Demo (possibly required for legacy deployment). 
+Cherry-pick any changes on Demo (if required) that may be required for legacy deployment. 
 
 Push the changes to the remote repository:
 
