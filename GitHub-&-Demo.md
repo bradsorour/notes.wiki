@@ -1,10 +1,20 @@
 ## Pushing the latest services/changes to Demo environment
 
-Pull the changes from upstream. Your master needs to be up to date.
+### On master branch
 
-`$ git fetch --all` and `$ git pull`
+On the `master` branch, pull the changes from upstream. Your master needs to be up to date.
 
-On the Demo branch, copy the commit hashes to a scratch file.
+`$ git fetch --all` 
+
+and
+
+`$ git pull`
+
+Make a copy of the hashes (for reference) using `$ git log`.
+
+### On demo branch
+
+On the `demo` branch, Make a copy of the hashes (for reference) using `$ git log`.
 
 Reset the head to master (i.e. the latest changes)
 
