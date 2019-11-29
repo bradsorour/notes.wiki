@@ -1,4 +1,4 @@
-## Pushing latest changes to Demo environment
+## Pushing the latest services/changes to Demo environment
 
 Pull the changes from upstream. Your master needs to be up to date.
 
