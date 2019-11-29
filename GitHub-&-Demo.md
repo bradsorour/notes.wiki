@@ -16,7 +16,7 @@ Make a copy of the commit hashes (for reference).
 
 Make a copy of the hashes (for reference).
 
-Reset the head to master (i.e. the latest changes)
+Reset the head to master to effect the latest changes on master.
 
 `$ git reset --hard origin/master`
 
