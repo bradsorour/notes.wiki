@@ -10,11 +10,11 @@ and
 
 `$ git pull`
 
-Make a copy of the hashes (for reference) using `$ git log`.
+Make a copy of the commit hashes (for reference).
 
 ### On demo branch
 
-Make a copy of the hashes (for reference) using `$ git log`.
+Make a copy of the hashes (for reference).
 
 Reset the head to master (i.e. the latest changes)
 
