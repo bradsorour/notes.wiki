@@ -26,12 +26,29 @@ Push the changes to the remote repository:
 
 `$ git push origin +demo`
 
-### Add the following to 
+### Update Jenkinsfile_CNP
+
+Ensure that Jenkinsfile_CNP is edited with the following:
 
 ```
- if ("demo" != "${env.BRANCH_NAME}") {
+withPipeline(type, product, component) {
+    enableDockerBuild()
+    installCharts()
+
+    if ("demo"  != "${env.BRANCH_NAME}") {
         enableAksStagingDeployment()
         disableLegacyDeployment()
     }
     loadVaultSecrets(secrets)
+
+    after('functionalTest:preview') {
+        steps.archiveArtifacts allowEmptyArchive: true, artifacts: '**/site/serenity/**/*'
+    }
+
+    after('functionalTest:aat') {
+        steps.archiveArtifacts allowEmptyArchive: true, artifacts: '**/site/serenity/**/*'
+    }
+
+    enableSlackNotifications('#ia-tech')
+}
 ```
