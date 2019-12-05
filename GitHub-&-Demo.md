@@ -26,7 +26,7 @@ Push the changes to the remote repository:
 
 `$ git push origin +demo`
 
-### Update Jenkinsfile_CNP
+### (updated Jenkinsfile_CNP file)
 
 Ensure that Jenkinsfile_CNP is edited with the following:
 
