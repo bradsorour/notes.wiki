@@ -25,3 +25,13 @@ Cherry-pick any changes on Demo (if required) that may be required for legacy de
 Push the changes to the remote repository:
 
 `$ git push origin +demo`
+
+### Add the following to 
+
+```
+ if ("demo" != "${env.BRANCH_NAME}") {
+        enableAksStagingDeployment()
+        disableLegacyDeployment()
+    }
+    loadVaultSecrets(secrets)
+```
