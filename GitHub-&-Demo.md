@@ -40,15 +40,6 @@ withPipeline(type, product, component) {
         disableLegacyDeployment()
     }
     loadVaultSecrets(secrets)
+    ...
 
-    after('functionalTest:preview') {
-        steps.archiveArtifacts allowEmptyArchive: true, artifacts: '**/site/serenity/**/*'
-    }
-
-    after('functionalTest:aat') {
-        steps.archiveArtifacts allowEmptyArchive: true, artifacts: '**/site/serenity/**/*'
-    }
-
-    enableSlackNotifications('#ia-tech')
-}
 ```
