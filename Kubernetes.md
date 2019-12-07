@@ -26,7 +26,11 @@ Once Kubernetes has completed downloading the containers, you can see the contai
 
 `$ kubectl get pods`
 
-and 
+For more detailed information, use the command:
+
+`$ kubectl get pods -o wide`
+
+To get the running services, use the command:
 
 `$ kubectl get services`
 
