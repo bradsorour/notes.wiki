@@ -26,6 +26,10 @@ Once Kubernetes has completed downloading the containers, you can see the contai
 
 `$ kubectl get pods`
 
+and
+
+`$ kubectl describe pods`
+
 For more detailed information (such as the IP address internal to the VM), use the command:
 
 `$ kubectl get pods -o wide`
