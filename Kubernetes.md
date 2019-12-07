@@ -54,5 +54,7 @@ Push the image to Docker (from inside the client directory):
 
 `$ docker push bradsorour/multi-client`
 
+Trigger deployment updates
+
 
 
