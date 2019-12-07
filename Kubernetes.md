@@ -6,6 +6,8 @@ Start by executing installation:
 
 `$ minikube start`
 
+To check the status on running minikube:
+
 `$ minikube status`
 
 `$ kubectl cluster-info `
