@@ -54,8 +54,8 @@ Push the image to Docker (from inside the client directory):
 
 `$ docker push bradsorour/multi-client`
 
-Trigger deployment updates
-(this is difficult to do in Kubernetes)
+Trigger deployment updates:
+Use an imperative command to update the image version the deployment should use.
 
 
 
