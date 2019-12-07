@@ -67,3 +67,5 @@ To configure docker client to access docker server running in the virtual machin
 `$ eval $(minikube docker-env)`
 
 This is a temporary setting and only configures your current terminal window.
+
+Running the `$ docker ps` command will now list all the containers in this vm.
