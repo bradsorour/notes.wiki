@@ -60,5 +60,9 @@ _Use an imperative command to update the image version the deployment should use
 
 `$ kubectl set image deployment/client-deployment client=bradsorour/multi-client:v2`
 
+### Docker server in the virtual machine
+
+To access Docker in the virtual machine.
+
 
 
