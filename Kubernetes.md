@@ -29,3 +29,7 @@ Once Kubernetes has completed downloading the containers, you can see the contai
 and 
 
 `$ kubectl get services`
+
+### Get the IP of the VM
+
+`$ minikube ip`
