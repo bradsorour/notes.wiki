@@ -1,0 +1,15 @@
+## Minikube
+
+Troubleshooting:
+
+Start by executing installation:
+
+`$ minikube start`
+
+Now Minikube is started, a Kubernetes context called "minikube" is set by default during startup. You can switch between contexts using the command:
+
+`kubectl config use-context minikube`
+
+Once Kubernetes has completed downloading the containers, you can see the containers running by using the command:
+
+`kubectl get pods`
