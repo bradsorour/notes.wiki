@@ -46,17 +46,19 @@ Don't use localhost when running minikube, need to use the ip of the virtual mac
 
 ### Trigger deployment updates
 
-After making changes to the multi-client container, build the new image:
+After making changes to the multi-client container, build the new image tagged with a version number (v2):
 
-`$ docker build -t bradsorour/multi-client .`
+`$ docker build -t bradsorour/multi-client:v2 .`
 
 Push the image to Docker (from inside the client directory):
 
-`$ docker push bradsorour/multi-client`
+`$ docker push bradsorour/multi-client:v2`
 
 Trigger deployment updates:
 
 _Use an imperative command to update the image version the deployment should use._
+
+`$ kubectl set image deployment/client-deployment client=bradsorour/multi-client:v2`
 
 
 
