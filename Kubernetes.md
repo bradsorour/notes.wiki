@@ -32,4 +32,6 @@ and
 
 ### Get the IP of the VM
 
+Don't use localhost when running minikube, need to use the ip of the virtual machine. To get this use the following command:
+
 `$ minikube ip`
