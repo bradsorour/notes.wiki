@@ -70,4 +70,4 @@ This is a temporary setting and only configures your current terminal window.
 
 Running the `$ docker ps` command will now list all the containers running in this virtual machine.
 
-You could, for example, then prune all stopped containers inside this node (e.g. if there was a caching issue) using the command `$ docker system prune -a`
+You could then, for example, prune all stopped containers inside this node (e.g. if there was a caching issue) using the command `$ docker system prune -a`
