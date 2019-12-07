@@ -43,3 +43,16 @@ To get the running services, use the command:
 Don't use localhost when running minikube, need to use the ip of the virtual machine. To get this use the following command:
 
 `$ minikube ip`
+
+### After making changes to the multi-client container
+
+Build the new image:
+
+`$ docker build -t bradsorour/multi-client .`
+
+Push the image to Docker (from inside the client directory):
+
+`$ docker push bradsorour/multi-client`
+
+
+
