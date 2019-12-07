@@ -18,7 +18,11 @@ Now Minikube is started, a Kubernetes context called "minikube" is set by defaul
 
 ### Feed a config file to Kubernetes
 
-`$ kubectl apply -f client-pod.yaml`
+`$ kubectl apply -f <filename>`
+
+Alternatively, use the name of the folder to deploy numerous config files at the same time:
+
+`$ kubectl apply -f <directory>`
 
 ### Print the status of all running pods
 
