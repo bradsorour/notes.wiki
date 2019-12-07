@@ -6,6 +6,10 @@ Start by executing installation:
 
 `$ minikube start`
 
+`$ minikube status`
+
+`$ kubectl cluster-info `
+
 Now Minikube is started, a Kubernetes context called "minikube" is set by default during startup. You can switch between contexts using the command:
 
 `$ kubectl config use-context minikube`
