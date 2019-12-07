@@ -62,7 +62,8 @@ _Use an imperative command to update the image version the deployment should use
 
 ### Docker server in the virtual machine
 
-To access Docker in the virtual machine.
+To configure docker client to access docker server running in the virtual machine, use the following command:
 
+`$ eval $(minikube docker-env)`
 
-
+This only configures your current terminal window.
