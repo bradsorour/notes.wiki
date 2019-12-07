@@ -44,9 +44,9 @@ Don't use localhost when running minikube, need to use the ip of the virtual mac
 
 `$ minikube ip`
 
-### After making changes to the multi-client container
+### Trigger deployment updates
 
-Build the new image:
+After making changes to the multi-client container, build the new image:
 
 `$ docker build -t bradsorour/multi-client .`
 
@@ -55,6 +55,7 @@ Push the image to Docker (from inside the client directory):
 `$ docker push bradsorour/multi-client`
 
 Trigger deployment updates
+(this is difficult to do in Kubernetes)
 
 
 
