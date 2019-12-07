@@ -16,6 +16,10 @@ Now Minikube is started, a Kubernetes context called "minikube" is set by defaul
 
 `$ kubectl config use-context minikube`
 
+### Feed a config file to Kubernetes
+
+`$ kubectl apply -f client-pod.yaml`
+
 Once Kubernetes has completed downloading the containers, you can see the containers running by using the command:
 
 `$ kubectl get pods`
