@@ -25,3 +25,7 @@ Now Minikube is started, a Kubernetes context called "minikube" is set by defaul
 Once Kubernetes has completed downloading the containers, you can see the containers running by using the command:
 
 `$ kubectl get pods`
+
+and 
+
+`$ kubectl get services`
