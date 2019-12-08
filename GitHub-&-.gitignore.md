@@ -29,9 +29,10 @@ Add the line `.DS_Store` to the file _.gitignore_, which can be found at the top
 
 You can do this easily with this command in the top directory
 
-`echo .DS_Store >> .gitignore`
+`$ echo .DS_Store >> .gitignore`
 
 Then
 
-`git add .gitignore`
-`git commit -m "DS_Store banished"`
+`$ git add .gitignore`
+
+`$ git commit -m "DS_Store banished"`
