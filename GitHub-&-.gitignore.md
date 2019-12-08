@@ -23,11 +23,9 @@ Let’s say you have already added/committed some files to your git repository a
 
 Remove existing files from the repository:
 
-`find . -name .DS_Store -print0 | xargs -0 git rm -f --ignore-unmatch`
+`$ find . -name .DS_Store -print0 | xargs -0 git rm -f --ignore-unmatch`
 
-Add the line
-
-`.DS_Store` to the file .gitignore, which can be found at the top level of your repository (or created if it isn't there already). You can do this easily with this command in the top directory
+Add the line `.DS_Store` to the file .gitignore, which can be found at the top level of your repository (or created if it isn't there already). You can do this easily with this command in the top directory
 
 `echo .DS_Store >> .gitignore`
 
