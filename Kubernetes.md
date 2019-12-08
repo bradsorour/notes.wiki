@@ -103,3 +103,7 @@ Need to run the following commands for this project:
 And then for minikube:
 
 `$ minikube addons enable ingress`
+
+### Minikube Dashboard
+
+`$ minikube dashboard`
