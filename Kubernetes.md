@@ -80,6 +80,6 @@ You could then, for example, prune all stopped containers inside this node (e.g.
 
 To see the status of persistent volume claims, run the command
 
-`$ kubectl get pv`
+`$ kubectl get pv` and `$ kubctl get pvc`
 
 Look for the status of _Bound_
