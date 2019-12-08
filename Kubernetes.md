@@ -75,3 +75,11 @@ This is a temporary setting and only configures your current terminal window.
 Running the `$ docker ps` command will now list all the containers running in this virtual machine.
 
 You could then, for example, prune all stopped containers inside this node (e.g. if there was a caching issue) using the command `$ docker system prune -a`
+
+### Persistent volume claims
+
+To see the status of persistent volume claims, run the command
+
+`$ kubectl get pv`
+
+Look for the status of _bound_
