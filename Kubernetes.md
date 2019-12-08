@@ -86,10 +86,10 @@ Look for the status of _Bound_
 
 ### Creating a Secret
 
-This is done to store the Postgres database password. Run the following _imperative_ command:
+This is done to store the Postgres database password. Run the following _imperative_ command to create a secret:
 
-`$ kubectl create secret generic pgpassword --from-literal PGPASSWORD=12345asdf`
+`$ kubectl create secret generic pgpassword --from-literal PGPASSWORD=<password>`
 
-to verify that the secret was successfully created, run the command
+In our case we used the password _12345asdf_. To verify that the secret was successfully created, run the command
 
 `$ kubectl get secrets`
