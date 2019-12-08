@@ -21,7 +21,7 @@ Let’s say you have already added/committed some files to your git repository a
 
 ## Remove .DS_Store files from Git repository
 
-Remove existing files from the repository:
+Remove existing files from the repository by running the command from the root folder:
 
 `$ find . -name .DS_Store -print0 | xargs -0 git rm -f --ignore-unmatch`
 
