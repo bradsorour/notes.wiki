@@ -82,4 +82,4 @@ To see the status of persistent volume claims, run the command
 
 `$ kubectl get pv`
 
-Look for the status of _bound_
+Look for the status of _Bound_
