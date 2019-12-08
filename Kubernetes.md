@@ -107,3 +107,13 @@ And then for minikube:
 ### Minikube Dashboard
 
 `$ minikube dashboard`
+
+### Helm and Tiller
+
+Create a new service account called tiller in the kube-system namespace
+
+`$ kubectl create serviceaccount --namespace kube-system tiller`
+
+Create a new clusterrolebinding with the role 'cluster-admin' and assign it to service account 'tiller'
+
+`$ kubectl create clusterrolebinding tiller-cluster-rule --clusterrole=cluster-admin --serviceaccount=kube-system:tiller`
