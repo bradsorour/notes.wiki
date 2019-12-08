@@ -83,3 +83,13 @@ To see the status of persistent volume claims, run the command
 `$ kubectl get pv` and `$ kubctl get pvc`
 
 Look for the status of _Bound_
+
+### Creating a Secret
+
+This is done to store the Postgres database password. Run the following _imperative_ command:
+
+`$ kubectl create secret generic pgpassword --from-literal PGPASSWORD=12345asdf`
+
+to verify that the secret was successfully created, run the command
+
+`$ kubectl get secrets`
