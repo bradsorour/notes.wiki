@@ -93,3 +93,13 @@ This is done to store the Postgres database password. Run the following _imperat
 In our case we used the password _12345asdf_. To verify that the secret was successfully created, run the command
 
 `$ kubectl get secrets`
+
+### Ingress
+
+Need to run the following commands for this project:
+
+`$ kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/master/deploy/static/mandatory.yaml`
+
+And then for minikube:
+
+`$ minikube addons enable ingress`
