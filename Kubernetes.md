@@ -1,4 +1,4 @@
-## Minikube
+## Course Content
 
 Diagrams:
 
@@ -21,6 +21,8 @@ Completed code for the Multi K8s Project:
 https://github.com/StephenGrider/multi-k8s
 
 ***
+
+### Minikube
 
 Start by executing installation:
 
