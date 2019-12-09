@@ -2,7 +2,7 @@
 
 For the complete project see: https://github.com/StephenGrider/DockerCasts
 
-Troubleshooting:
+***
 
 Start by executing installation:
 
