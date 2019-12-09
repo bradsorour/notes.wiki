@@ -124,7 +124,11 @@ Create a new clusterrolebinding with the role 'cluster-admin' and assign it to s
 
 ## Local Environment Cleanup
 
-To clean up some of the work I did on your local machine. Remember, we have a running Kubernetes cluster, and we have also built a ton of images.
+### Google Cloud Cleanup
+
+https://www.udemy.com/course/docker-and-kubernetes-the-complete-guide/learn/lecture/11684242#questions
+
+To clean up some of the work done on the local machine. Remember, we have a running Kubernetes cluster, and we have also built a ton of images.
 
 ### Stopping Minikube
 
