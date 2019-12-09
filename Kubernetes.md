@@ -126,6 +126,8 @@ Create a new clusterrolebinding with the role 'cluster-admin' and assign it to s
 
 ### Google Cloud Cleanup
 
+If you want to close down the Kubernetes cluster running on Google Cloud, do the following.  Remember, you are paying for the running cluster!
+
 https://www.udemy.com/course/docker-and-kubernetes-the-complete-guide/learn/lecture/11684242#questions
 
 To clean up some of the work done on the local machine. Remember, we have a running Kubernetes cluster, and we have also built a ton of images.
