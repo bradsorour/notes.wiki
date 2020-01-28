@@ -328,7 +328,7 @@ Force push to the remote repository:
 
 `$ git push origin +RIA-436-2087-submit-hearing-requirements`
 
-### Setting (fetch) and (push) URLS
+## Setting (fetch) and (push) URLS
 Use these commands to set the (fetch) and (push) urls:
 
 Check the current settings with the following command:
@@ -338,4 +338,7 @@ Check the current settings with the following command:
 Set using the following commands:
 
 `$ git remote set-url origin git@github.com:hmcts/rpx-xui-webapp.git`
+
+and
+
 `$ git remote set-url --push git@github.com:bradsorour/rpx-xui-webapp.git`
