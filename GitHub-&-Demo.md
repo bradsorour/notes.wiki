@@ -26,7 +26,7 @@ Push the changes to the remote repository:
 
 `$ git push origin +demo`
 
-### On switch-for-demo branch (for `ia-case-notifications-api` and `ia-case-documents-api`)
+### On switch-for-demo branch (for ia-case-notifications and ia-case-documents)
 
 Make a copy of the hashes (for reference).
 
