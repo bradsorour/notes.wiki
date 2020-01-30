@@ -38,7 +38,15 @@ Cherry-pick the changes on switch-for-demo that is required for Jenkinsfile belo
 
 Push the changes to the remote repository:
 
-`$ git push origin +demo`
+`$ git push origin +switch-for-demo`
+
+Switch to the demo repository:
+
+`$ git checkout demo`
+
+Reset the head to switch-for-demo to effect the latest changes on demo.
+
+`$ git reset --hard origin/switch-for-demo`
 
 ### (updated Jenkinsfile_CNP file)
 
