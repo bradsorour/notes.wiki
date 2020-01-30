@@ -12,7 +12,7 @@ and
 
 Make a copy of the commit hashes (for reference).
 
-### On demo branch
+### On demo branch (for ia-case-api only)
 
 Make a copy of the hashes (for reference).
 
@@ -21,6 +21,20 @@ Reset the head to master to effect the latest changes on master.
 `$ git reset --hard origin/master`
 
 Cherry-pick any changes on Demo (if required) that may be required for legacy deployment. 
+
+Push the changes to the remote repository:
+
+`$ git push origin +demo`
+
+### On switch-for-demo branch (for `ia-case-notifications-api` and `ia-case-documents-api`)
+
+Make a copy of the hashes (for reference).
+
+Reset the head to master to effect the latest changes on master.
+
+`$ git reset --hard origin/master`
+
+Cherry-pick the changes on switch-for-demo that is required for Jenkinsfile below. 
 
 Push the changes to the remote repository:
 
