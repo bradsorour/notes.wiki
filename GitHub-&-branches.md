@@ -148,6 +148,18 @@ To delete all your git stashes at once:
 
 `$ git stash clear`
 
+### git stash show
+
+To see a summary of changes to a file, but will not show the diff, use the command:
+
+`$ git stash show`
+
+To check the diff against a selected stash:
+
+`$ git stash show -p stash@{0}`
+
+
+
 ## Delete a branch 
 
 On your local filesystem:
