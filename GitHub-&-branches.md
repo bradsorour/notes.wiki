@@ -158,7 +158,13 @@ To check the diff against a selected stash:
 
 `$ git stash show -p stash@{0}`
 
+### git diff
 
+A common command which is used to show changes between commits, commit and working tree, etc.
+
+To get difference between top most stash stash@{0} and master branch:
+
+`$ git diff stash@{0} master'
 
 ## Delete a branch 
 
