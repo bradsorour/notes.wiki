@@ -164,7 +164,7 @@ A common command which is used to show changes between commits, commit and worki
 
 To get difference between top most stash stash@{0} and master branch:
 
-`$ git diff stash@{0} master'
+`$ git diff stash@{0} master`
 
 ## Delete a branch 
 
