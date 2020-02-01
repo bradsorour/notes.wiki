@@ -35,6 +35,8 @@ To sort imports, open the Command Palette and type `Sort Imports`. This will arr
 
 So we don't always have to right-click and use the command 'Run Python File in Terminal' to run our program, install the extension called `Code Runner`. This will allow you to run the program using the Play button in the top right corner.
 
+The Code Runner keyboard shortcut is `ctrl + alt + N`
+
 ## Current User Settings
 
 ```
