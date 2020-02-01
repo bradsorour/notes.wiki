@@ -30,6 +30,9 @@ To format your code use the command `shift + alt + F`
 
 To sort imports, open the Command Palette and type `Sort Imports`. This will arrange imports.
 
+### File Icon Theme
+
+Install AYU from the Extensions for a better file icon theme.
 
 ### Install Code Runner
 
@@ -82,6 +85,7 @@ venv
         "python": "$pythonPath -u $fullFileName"
     },
     "code-runner.showExecutionMessage": false,
-    "code-runner.clearPreviousOutput": true
+    "code-runner.clearPreviousOutput": true,
+    "workbench.iconTheme": "ayu"
 }
 ```
