@@ -39,9 +39,11 @@ The Code Runner keyboard shortcut is `ctrl + alt + N`.
 
 For any input, you need to use the command 'Run Python File in Terminal'. You cannot use Code Runner, as it's for read-only.
 
-### Using with Git
+## Using with Git
 
-* Run `git init` from the VS Code terminal
+From the VS Code terminal, run the following commands:
+
+* `$ git init`
 
 * Create a `.gitignore` file and add the following:
 
@@ -49,6 +51,15 @@ For any input, you need to use the command 'Run Python File in Terminal'. You ca
 venv
 .vscode
 ```
+
+* `$ git add .`
+
+* `$ git commit -m "initial commit"`
+
+* `$ git remote add origin <name-of-copied-github-repository-url>`
+
+* `$ git push origin master`
+
 
 ## Current User Settings
 
