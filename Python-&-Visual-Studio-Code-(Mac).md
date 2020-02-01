@@ -19,3 +19,7 @@ A great tutorial on setting up a Python development environment in VSCode on Mac
 In a VC Code terminal window, type the following command `python3 -m venv venv`
 
 To use this virtual environment, select this from the Settings
+
+## Installing packages into the virtual environment
+
+In a terminal run the following command `pip install <package>`
