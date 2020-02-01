@@ -23,3 +23,7 @@ To use this virtual environment, select this from the Settings icon in the botto
 ### Installing packages into the virtual environment
 
 In a terminal run the following command `pip install <package>`
+
+### Formatting code
+
+To format your code use the command `shift + alt + F`
