@@ -13,3 +13,9 @@ A great tutorial on setting up a Python development environment in VSCode on Mac
 * To access default settings, open the Command Palette and type `Default Settings` 
 
 * To see which version of Python you are using, type `which python3` into the VS Code terminal
+
+### Creating a virtual environment
+
+In a VC Code terminal window, type the following command `python3 -m venv venv`
+
+To use this virtual environment, select this from the Settings
