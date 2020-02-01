@@ -27,3 +27,24 @@ In a terminal run the following command `pip install <package>`
 ### Formatting code
 
 To format your code use the command `shift + alt + F`
+
+To sort imports, open the Command Palette and type `Sort Imports'. This will arrange imports.
+
+
+## Current User Settings
+
+```
+{
+    "editor.fontSize": 13,
+    "editor.minimap.enabled": false,
+    "window.zoomLevel": 1,
+    "python.dataScience.sendSelectionToInteractiveWindow": true,
+    "python.linting.pylintArgs": ["--generate-members"],
+    "workbench.settings.editor": "json",
+    "workbench.settings.openDefaultSettings": true,
+    "workbench.settings.useSplitJSON": true,
+    "python.pythonPath": "/usr/local/bin/python3",
+    "python.formatting.provider": "black",
+    "editor.formatOnSave": true,
+}
+```
