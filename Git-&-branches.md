@@ -136,7 +136,7 @@ Delete the branch on github:
 
 `$ git push origin :[name_of_your_new_branch]`
 
-To delete a local repository, simply delete the folder on the filesystem.
+**To delete a local repository, simply delete the folder on the filesystem.**
 
 The only difference is the : to say delete, you can do it too by using github interface to remove branch : [https://help.github.com/articles/deleting-unused-branches](https://help.github.com/articles/deleting-unused-branches).
 
