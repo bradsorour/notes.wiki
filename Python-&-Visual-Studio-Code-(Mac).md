@@ -43,12 +43,19 @@ So we don't always have to right-click and use the command 'Run Python File in T
     "editor.minimap.enabled": false,
     "window.zoomLevel": 1,
     "python.dataScience.sendSelectionToInteractiveWindow": true,
-    "python.linting.pylintArgs": ["--generate-members"],
+    "python.linting.pylintArgs": [
+        "--generate-members"
+    ],
     "workbench.settings.editor": "json",
     "workbench.settings.openDefaultSettings": true,
     "workbench.settings.useSplitJSON": true,
     "python.pythonPath": "/usr/local/bin/python3",
     "python.formatting.provider": "black",
     "editor.formatOnSave": true,
+    "code-runner.executorMap": {
+        "python": "$pythonPath -u $fullFileName"
+    },
+    "code-runner.showExecutionMessage": false,
+    "code-runner.clearPreviousOutput": true
 }
 ```
