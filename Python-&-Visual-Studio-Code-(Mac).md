@@ -28,7 +28,7 @@ In a terminal run the following command `pip install <package>`
 
 To format your code use the command `shift + alt + F`
 
-To sort imports, open the Command Palette and type `Sort Imports'. This will arrange imports.
+To sort imports, open the Command Palette and type `Sort Imports`. This will arrange imports.
 
 
 ## Current User Settings
