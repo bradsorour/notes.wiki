@@ -11,3 +11,5 @@ A great tutorial on setting up a Python development environment in VSCode on Mac
 * To open the Command Pallette, use `ctrl + cmd + P`
 
 * To access default settings, open the Command Palette and type `Default Settings` 
+
+* To see which version of Python you are using, type `which python3` into the VS Code terminal
