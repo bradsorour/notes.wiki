@@ -6,8 +6,8 @@ A great tutorial on setting up a Python development environment in VSCode on Mac
 
 * Intall the Python Extension from within VS Code
 
-To change the Python interpreter in VS Code use the Settings Gear icon in bottom left corner.
+* To change the Python interpreter in VS Code use the Settings Gear icon in bottom left corner.
 
-To open the Command Pallette, use `ctrl + cmd + P`
+* To open the Command Pallette, use `ctrl + cmd + P`
 
 * To access default settings, open the Command Palette and type `Default Settings` 
