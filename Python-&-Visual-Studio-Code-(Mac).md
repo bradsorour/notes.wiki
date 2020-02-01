@@ -68,9 +68,9 @@ venv
 
 ```
 {
-    "editor.fontSize": 13,
+    "editor.fontSize": 16,
     "editor.minimap.enabled": false,
-    "window.zoomLevel": 1,
+    "window.zoomLevel": -1,
     "python.dataScience.sendSelectionToInteractiveWindow": true,
     "python.linting.pylintArgs": [
         "--generate-members"
@@ -86,6 +86,7 @@ venv
     },
     "code-runner.showExecutionMessage": false,
     "code-runner.clearPreviousOutput": true,
-    "workbench.iconTheme": "ayu"
+    "workbench.iconTheme": "ayu",
+    "terminal.integrated.fontSize": 15
 }
 ```
