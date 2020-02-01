@@ -31,6 +31,10 @@ To format your code use the command `shift + alt + F`
 To sort imports, open the Command Palette and type `Sort Imports`. This will arrange imports.
 
 
+### Install Code Runner
+
+So we don't always have to right-click and use the command `Run Python File in Terminal`, install the extension called `Code Runner`. This will allow you to run the program using the play button in the top right corner.
+
 ## Current User Settings
 
 ```
