@@ -41,6 +41,8 @@ _Go ahead and make changes as per 'feature/RIA-1540-1544-overview_tabs'_
 2. Ensure that the GitHub PR (Pull Request) name has the Jira ticket name in front
 3. When putting the story into code review, put the GitHub PR link in the Jira ticket (in the comments section)
 
+***
+
 ## Pushing the latest services/changes to Demo environment
 
 ### On master branch
