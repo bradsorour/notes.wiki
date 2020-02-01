@@ -39,6 +39,17 @@ The Code Runner keyboard shortcut is `ctrl + alt + N`.
 
 For any input, you need to use the command 'Run Python File in Terminal'. You cannot use Code Runner, as it's for read-only.
 
+### Using with Git
+
+* Run `git init` from the VS Code terminal
+
+* Create a `.gitignore` file and add the following:
+
+```
+venv
+.vscode
+```
+
 ## Current User Settings
 
 ```
