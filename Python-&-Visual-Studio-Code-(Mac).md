@@ -14,7 +14,7 @@ A great tutorial on setting up a Python development environment in VSCode on Mac
 
 * To see which version of Python you are using, type `which python3` into the VS Code terminal
 
-## Creating a virtual environment
+### Creating a virtual environment
 
 In a VC Code terminal window, type the following command `python3 -m venv venv`
 
