@@ -35,3 +35,16 @@ A dangling image is an image that is not tagged and is not used by any container
 To remove all images which are not referenced by any existing container, not just the dangling ones, use the prune command with the -a flag:
 
 `$ docker image prune -a`
+
+### Remove all unused volumes
+
+Remove all unused volumes
+To remove all unused volumes use the docker image prune command:
+
+`$ docker volume prune`
+
+### Remove all unused network
+
+Use the docker network prune command to remove all unused networks.
+
+`$ docker network prune`
