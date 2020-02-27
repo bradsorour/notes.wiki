@@ -43,7 +43,7 @@ To remove all unused volumes use the docker image prune command:
 
 `$ docker volume prune`
 
-### Remove all unused network
+### Remove all unused networks
 
 Use the docker network prune command to remove all unused networks.
 
