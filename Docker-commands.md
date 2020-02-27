@@ -51,16 +51,10 @@ Use the docker network prune command to remove all unused networks.
 
 ## Troubleshooting
 
-If unable to bring the containers down due to an error similar to this:
+If unable to bring containers down due to an error similar to this:
 
 `ERROR: network docker_default has active endpoints`
 
-Then run the command:
+Then run the command `$ docker network inspect docker_default` to see what containers are attached to the network.
 
-`$ docker network inspect docker_default`
-
-to see what containers are attached to the network.
-
-Run `$ docker rm mysql -f` to stop the attached mysql container.
-
-Then remove the network with `$ docker network disconnect -f docker_default mysql`
+Run `$ docker rm mysql -f` to stop the attached mysql container. Then remove the network with `$ docker network disconnect -f docker_default mysql`
