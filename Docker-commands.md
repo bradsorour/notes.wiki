@@ -1,9 +1,10 @@
 
 ## Docker containers
-Stop all containers
 
-`docker stop $(docker ps -a -q)`
+Stop all containers:
 
-Remove all containers
+`$ docker stop $(docker ps -a -q)`
 
-`docker rm $(docker ps -a -q)`
+Remove all containers:
+
+`$ docker rm $(docker ps -a -q)`
