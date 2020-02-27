@@ -1,5 +1,5 @@
 
-## Docker containers
+### Removing docker containers
 
 To stop all containers:
 
@@ -12,6 +12,16 @@ To remove all containers:
 To remove all stopped containers:
 
 `$ docker container prune`
+
+### Removing docker images
+
+To remove one or more Docker images use the docker images ls command to find the ID of the images you want to remove.
+
+`$ docker image ls`
+
+Once you’ve located the images you want to remove, pass their IMAGE ID to the docker image rm command. For example, to remove the first two images listed in the output above run:
+
+`$ docker image rm 75835a67d134 2a4cca5ac898`
 
 ### Remove dangling images
 
