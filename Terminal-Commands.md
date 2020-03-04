@@ -18,7 +18,7 @@ Give execute permission to your script:
 
 or
 
-`$ sudo chmod 755 /path/to/yourscript.sh`
+`$ sudo chmod 755 yourscript.sh`
 
 And to run your script:
 
