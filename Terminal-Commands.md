@@ -14,7 +14,11 @@
 ### Run a .sh (shell) script
 Give execute permission to your script:
 
-`$ chmod +x /path/to/yourscript.sh`
+`$ chmod +x /path/to/yourscript.sh` 
+
+or
+
+`$ sudo chmod 755 /path/to/yourscript.sh`
 
 And to run your script:
 
