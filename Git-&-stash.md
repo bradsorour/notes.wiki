@@ -42,3 +42,10 @@ A common command which is used to show changes between commits, commit and worki
 To get difference between top most stash stash@{0} and master branch:
 
 `$ git diff stash@{0} master`
+
+### git stash drop
+
+To remove a stash run the command:
+
+`$ git stash drop stash@{0}`
+ 
