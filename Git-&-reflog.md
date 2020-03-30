@@ -4,7 +4,7 @@ Use the following to see a compressed view of the log.
 
 `$ git log --format=online`
 
-Will display in the following format:
+Will display in the git log in the compressed format:
 
 ```
 821fd7d (HEAD -> RIA-2715-errors-logging-as-traces, origin/RIA-2715-errors-logging-as-traces) RIA-2715 errors logging as traces
