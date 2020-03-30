@@ -4,6 +4,16 @@ Use the following to see a compressed view of the log.
 
 `$ git log --format=online`
 
+Will display in the following format:
+
+```821fd7d74e78dcfe2fe2ced1e8e3ca01b4edc378 (HEAD -> RIA-2715-errors-logging-as-traces, origin/RIA-2715-errors-logging-as-traces) RIA-2715 errors logging as traces
+41f36c9545d8b9718ff0164c2733914026095fa2 (origin/master, origin/HEAD, master) RIA-2739: Sending notification to hearing centre (#329)
+f67ae7b7e4ed2dabbc2bcc22f241c5aef56e53e3 RIA-2558: Change of designated hearing centre handling. (#328)
+0be4dad8271e63faebb595dfdf25b6a26647d587 RIA-2833: `CHANGE_HEARING_CENTRE` event can now happen across more states. (#324)
+65952b0b6a22e9cc4396a72e7a8b5aea9367feb5 RIA-2558: Change of designated hearing centre handling. (#319)
+40d85806fb87b00cba517b7543901ebd6c826584 RIA-2634: Event added for change of hearing centre. (#310)
+```
+
 ## $ git reflog
 
 Use the following command to give you a detailed git commit history:
