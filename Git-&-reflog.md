@@ -6,12 +6,12 @@ Use the following to see a compressed view of the log.
 
 Will display in the following format:
 
-```821fd (HEAD -> RIA-2715-errors-logging-as-traces, origin/RIA-2715-errors-logging-as-traces) RIA-2715 errors logging as traces
-41f36 (origin/master, origin/HEAD, master) RIA-2739: Sending notification to hearing centre (#329)
-f67ae RIA-2558: Change of designated hearing centre handling. (#328)
-0be4d RIA-2833: `CHANGE_HEARING_CENTRE` event can now happen across more states. (#324)
-6595 RIA-2558: Change of designated hearing centre handling. (#319)
-40d85 RIA-2634: Event added for change of hearing centre. (#310)
+```
+821fd7d (HEAD -> RIA-2715-errors-logging-as-traces, origin/RIA-2715-errors-logging-as-traces) RIA-2715 errors logging as traces
+41f36c9 (origin/master, origin/HEAD, master) RIA-2739: Sending notification to hearing centre (#329)
+f67ae7b RIA-2558: Change of designated hearing centre handling. (#328)
+0be4dad RIA-2833: `CHANGE_HEARING_CENTRE` event can now happen across more states. (#324)
+65952b0 RIA-2558: Change of designated hearing centre handling. (#319)
 ```
 
 ## $ git reflog
