@@ -1,3 +1,9 @@
+## $ git log --format=online
+
+Use the following to see a compressed view of the log.
+
+`$ git log --format=online`
+
 ## $ git reflog
 
 Use the following command to give you a detailed git commit history:
