@@ -95,7 +95,9 @@ Then you need to apply to merge changes, if your branch is derivated from develo
 
 `$ git merge [name_of_your_remote]/develop`
 
-## Pull a submodule (repository within a repository)
+## Submodule (repository within a repository)
+
+Submodules are Git repositories nested inside a parent Git repository at a specific path in the parent repository’s working directory. Submodules allow you to keep projects in separate repositories but still be able to reference them as folders in the working directory of other repositories.
 
 To pull the changes in a submodule, you will run the following command:
 
