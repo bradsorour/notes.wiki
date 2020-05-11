@@ -95,6 +95,11 @@ Then you need to apply to merge changes, if your branch is derivated from develo
 
 `$ git merge [name_of_your_remote]/develop`
 
+## Pull a submodule (repository within a repository)
+
+To pull the changes in a submodule, you will need to run the following.
+
+`$ git submodule update --remote --merge`
 
 ## Updating a feature branch
 First, update your local master branch.
