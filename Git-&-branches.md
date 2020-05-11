@@ -97,7 +97,7 @@ Then you need to apply to merge changes, if your branch is derivated from develo
 
 ## Pull a submodule (repository within a repository)
 
-To pull the changes in a submodule, you will need to run the following.
+To pull the changes in a submodule, you will run the following command:
 
 `$ git submodule update --remote --merge`
 
