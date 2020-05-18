@@ -1,12 +1,16 @@
 ### Deployment steps
 
-1. Notify **ia-deployments** channel
+1. Notify **ia-deployments** channel in Slack
 
 ```
 @here releasing <ticket number> for:
 * ia-case-notifications-api
 * ia-case-api
 ```
+
+2. Squash and merge PR's in GitHub (according to merge order below)
+3. Check **ia-tech** channel in Slack to see if everything okay with PR's
+
 
 ### PR merge order
 
