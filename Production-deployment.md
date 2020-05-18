@@ -39,4 +39,4 @@ We may need to check the pod logs in some cases.
 * If we change existing events, we need to check them carefully for breaking changes
 * Same as above for CCD definitions
 * Sometime when the build does not start automatically in Jenkins, there is a need to start the build manually using the "Build now" link in Jenkins
-* [Using Containers in the Pipeline](https://tools.hmcts.net/confluence/display/CNP/Using+Containers+in+the+Pipeline#UsingContainersinthePipeline-GettingInformationaboutyourContainers)
+* For viewing pod logs see [Using Containers in the Pipeline](https://tools.hmcts.net/confluence/display/CNP/Using+Containers+in+the+Pipeline#UsingContainersinthePipeline-GettingInformationaboutyourContainers)
