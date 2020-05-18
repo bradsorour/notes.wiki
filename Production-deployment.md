@@ -1,4 +1,14 @@
-### Deployment order
+### Deployment steps
+
+1. Notify **ia-deployments** channel
+
+```
+@here releasing <ticket number> for:
+* ia-case-notifications-api
+* ia-case-api
+```
+
+### PR merge order
 
 Typically we deploy in the following order:
 
