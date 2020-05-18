@@ -1,4 +1,4 @@
-### Deployment steps
+## Deployment steps
 
 1. Notify **ia-deployments** channel in Slack
 
