@@ -1,4 +1,4 @@
-## Deployment order
+### Deployment order
 
 Typically we deploy in the following order:
 
@@ -7,17 +7,17 @@ Typically we deploy in the following order:
 
 It's okay to start from ia-case-api in some cases if there are not any new events (e.g. mostly refactoring). Try deploy the PR's so they are independent or at least there are no breaking changes.
 
-## Squash and merge
+### Squash and merge
 
 Always use "Squash and merge" for PR in GitHub and keep comments short.
 
-## Green build
+### Green build
 
 Once build is green, check if everything is okay in ia-tech channel in Slack. Every 15 min there are some notifications is anything is wrong. For example, currently AAT K8 clusters be out-of-sync for ia-case-api, in which case we need to reach out to platform engineering to investigate.
 
 We may need to check the pod logs in some cases.
 
-## Troubleshooting
+### Troubleshooting
 
 * New events are okay
 * If we change existing events, we need to check them carefully for breaking changes
