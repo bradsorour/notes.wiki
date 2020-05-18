@@ -1,6 +1,7 @@
 ## Deployment steps
 
-1. Notify **ia-deployments** channel in Slack
+1. Run **yarn validate** on branch to check for new fields and breaking changes. An error here means we need to create an intermediate spreadsheet.
+2. Notify **ia-deployments** channel in Slack
 
 ```
 @here releasing <ticket number> for:
@@ -8,11 +9,11 @@
 * ia-case-api
 ```
 
-2. **Squash and merge** PR's in GitHub (according to merge order below) and check for green build in Jenkins
-3. Check **ia-tech** channel in Slack to see if everything okay with merged PR's, K8 clusters
-4. Post update message to **ia-deployment** channel
-5. QA does post-release test in AAT before moving to 'Done'
-6. Post final message to **ia-deploymens** channel
+3. **Squash and merge** PR's in GitHub (according to merge order below) and check for green build in Jenkins
+4. Check **ia-tech** channel in Slack to see if everything okay with merged PR's, K8 clusters
+5. Post update message to **ia-deployment** channel
+6. QA does post-release test in AAT before moving to 'Done'
+7. Post final message to **ia-deploymens** channel
 
 ### PR merge order
 
@@ -36,7 +37,8 @@ We may need to check the pod logs in some cases.
 ### Troubleshooting
 
 * New events are okay
-* If we change existing events, we need to check them carefully for breaking changes
+* If we change existing events, we need to check them carefully for breaking changes. IMPORTANT: Look for new fields int AsylumCaseFieldDefiition - check these against CCD definitions file. Read is okay. Should not write to asylum case as this can cause breaking changes.
 * Same as above for CCD definitions
 * Sometime when the build does not start automatically in Jenkins, there is a need to start the build manually using the "Build now" link in Jenkins
 * For viewing pod logs see [Using Containers in the Pipeline](https://tools.hmcts.net/confluence/display/CNP/Using+Containers+in+the+Pipeline#UsingContainersinthePipeline-GettingInformationaboutyourContainers)
+* When changing values.yaml (e.g. new email address) there is a need to also update flux to have the same chart value. **Flux operator:** this is a job looking for docker containers in the docker registry.
