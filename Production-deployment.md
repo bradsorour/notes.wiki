@@ -8,9 +8,11 @@
 * ia-case-api
 ```
 
-2. Squash and merge PR's in GitHub (according to merge order below)
-3. Check **ia-tech** channel in Slack to see if everything okay with PR's
-
+2. **Squash and merge** PR's in GitHub (according to merge order below) and check for green build in Jenkins
+3. Check **ia-tech** channel in Slack to see if everything okay with merged PR's, K8 clusters
+4. Post update message to **ia-deployment** channel
+5. QA does post-release test in AAT before moving to 'Done'
+6. Post final message to **ia-deploymens** channel
 
 ### PR merge order
 
