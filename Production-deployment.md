@@ -34,7 +34,15 @@ Once build is green, check if everything is okay in ia-tech channel in Slack. Ev
 
 We may need to check the pod logs in some cases.
 
-### Troubleshooting
+## Intermediate Spreadsheet
+
+* In ia-ccd-definitions, take a look at Case Field only
+* Add new field in CaseField.json (with correct FieldType) - don't worry about other tabs
+* Run 'yarn validate' again to check for no errors after adding new field
+* Create new branch for intermediate spreadsheet (use full feature branch name)
+* Create new PR and merge into master
+
+## Troubleshooting
 
 * New events are okay
 * If we change existing events, we need to check them carefully for breaking changes. IMPORTANT: Look for new fields int AsylumCaseFieldDefiition - check these against CCD definitions file. Read is okay. Should not write to asylum case as this can cause breaking changes.
@@ -42,3 +50,8 @@ We may need to check the pod logs in some cases.
 * Sometimes when the build does not start automatically in Jenkins, there is a need to start the build manually using the "Build now" link in Jenkins
 * For viewing pod logs see [Using Containers in the Pipeline](https://tools.hmcts.net/confluence/display/CNP/Using+Containers+in+the+Pipeline#UsingContainersinthePipeline-GettingInformationaboutyourContainers)
 * When changing values.yaml (e.g. new email address) there is a need to also update flux to have the same chart value. **Flux operator:** this is a job looking for docker containers in the docker registry.
+* yarn validate does not cover dynamic variables. If ERROR for new fields, then need intermediate spreadsheet. For intermediate spreadsheet:
+   a) Deploy intermediate definition (spreadsheet)
+   b) Deploy code
+   c) Deploy final definition (spreadsheet)
+
