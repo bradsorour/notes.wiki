@@ -1,7 +1,7 @@
 ## Deployment steps
 
 1. Run **yarn validate** on branch to check for new fields and breaking changes. An error here means we need to create an intermediate spreadsheet.
-2. Notify **#ia-deployments** channel in Slack
+2. Notify _#ia-deployments_ channel in Slack
 
 ```
 @here releasing <ticket number> for:
@@ -10,10 +10,10 @@
 ```
 
 3. **Squash and merge** PR's in GitHub (according to merge order below) and check for green build in Jenkins
-4. Check **ia-tech** channel in Slack to see if everything okay with merged PR's, K8 clusters
-5. Post update message to **ia-deployment** channel
+4. Check _#ia-tech_ channel in Slack to see if everything okay with merged PR's, K8 clusters
+5. Post update message to _#ia-deployment_ channel
 6. QA does post-release test in AAT before moving to 'Done'
-7. Post final message to **ia-deploymens** channel
+7. Post final message to _#ia-deploymens_ channel
 
 ### PR merge order
 
