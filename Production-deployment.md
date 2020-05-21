@@ -36,7 +36,7 @@ We may need to check the pod logs in some cases.
 
 ## Intermediate spreadsheet
 
-* In **ia-ccd-definitions** repository, take a look at Case Field only
+* In **ia-ccd-definitions** repository, take a look at Case Field tab only
 * Add new field in CaseField.json (with correct FieldType) - don't worry about other tabs
 * Run **yarn validate** again to check for no errors after adding new field
 * Create new branch for intermediate spreadsheet (use full feature branch name)
