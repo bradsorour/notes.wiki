@@ -44,7 +44,7 @@ We may need to check the pod logs in some cases.
 
 ## Notes
 
-* For definition changes to ia-ccd-definitions only (i.e. no code changes) we can simply merge to master and wait for QA to upload spreadsheet (and perform sanity check). We do not need to check Slack, Jenkins, etc. in this instance.
+* For changes to **ia-ccd-definitions** only (i.e. no code changes) we can simply merge to master and wait for QA to upload spreadsheet (and perform sanity check). We do not need to check Slack, Jenkins, etc. in this instance.
 
 ## Troubleshooting
 
