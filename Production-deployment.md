@@ -30,7 +30,7 @@ Always use "Squash and merge" for PR in GitHub and keep comments short.
 
 ### Green build
 
-Once build is green, check if everything is okay in ia-tech channel in Slack. Every 15 min there are some notifications is anything is wrong. For example, currently AAT K8 clusters be out-of-sync, in which case we need to reach out to platform engineering to investigate.
+Once build is green, check if everything is okay in _#ia-tech_ channel in Slack. Every 15 min there are some notifications is anything is wrong. For example, currently AAT K8 clusters be out-of-sync, in which case we need to reach out to platform engineering to investigate.
 
 We may need to check the pod logs in some cases.
 
@@ -44,7 +44,7 @@ We may need to check the pod logs in some cases.
 
 ## Notes
 
-* For changes to **ia-ccd-definitions** only (i.e. no code changes) we can simply merge to master and wait for QA to upload spreadsheet (perform sanity check and give all clear). We do not need to check Slack, Jenkins, etc. in this instance. Once sanity check done, can post to **#ia-deployments** channel that successfully imported into prod.
+* For changes to **ia-ccd-definitions** only (i.e. no code changes) we can simply merge to master and wait for QA to upload spreadsheet (perform sanity check and give all clear). We do not need to check Slack, Jenkins, etc. in this instance. Once sanity check done, can post to _#ia-deployments_ channel that successfully imported into prod.
 
 ## Troubleshooting
 
