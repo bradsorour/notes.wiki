@@ -1,7 +1,7 @@
 ## Deployment steps
 
 1. Run **yarn validate** on branch to check for new fields and breaking changes. An error here means we need to create an intermediate spreadsheet.
-2. Notify **ia-deployments** channel in Slack
+2. Notify **#ia-deployments** channel in Slack
 
 ```
 @here releasing <ticket number> for:
@@ -44,7 +44,7 @@ We may need to check the pod logs in some cases.
 
 ## Notes
 
-* For changes to **ia-ccd-definitions** only (i.e. no code changes) we can simply merge to master and wait for QA to upload spreadsheet (perform sanity check and give all clear). We do not need to check Slack, Jenkins, etc. in this instance. Once sanity check done, can post to #ia-deployments channel that successfully imported into prod.
+* For changes to **ia-ccd-definitions** only (i.e. no code changes) we can simply merge to master and wait for QA to upload spreadsheet (perform sanity check and give all clear). We do not need to check Slack, Jenkins, etc. in this instance. Once sanity check done, can post to **#ia-deployments** channel that successfully imported into prod.
 
 ## Troubleshooting
 
