@@ -34,7 +34,7 @@ Once build is green, check if everything is okay in ia-tech channel in Slack. Ev
 
 We may need to check the pod logs in some cases.
 
-## Intermediate Spreadsheet
+## Intermediate spreadsheet
 
 * In **ia-ccd-definitions** repository, take a look at Case Field only
 * Add new field in CaseField.json (with correct FieldType) - don't worry about other tabs
