@@ -1,6 +1,6 @@
 ## Deployment steps
 
-1. Run **yarn validate** on branch to check for new fields and breaking changes. An error here means we need to create an intermediate spreadsheet.
+1. Run **yarn validate** on _ia-case-api_ branch to check for new fields and breaking changes. An error here means we need to create an intermediate spreadsheet.
 2. Notify _#ia-deployments_ channel in Slack
 
 ```
