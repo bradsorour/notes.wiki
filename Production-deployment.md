@@ -62,4 +62,4 @@ We may need to check the pod logs in some cases.
 
 * Deploy notifications first then flux
 * Need to be sure notifications version is up-and-running in prod (~ 15min)
-* Flux change will then trigger prod restart after ~5min
+* Flux change will then trigger prod restart (after ~ 5min)
