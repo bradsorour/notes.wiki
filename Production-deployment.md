@@ -19,7 +19,7 @@
 
 Typically we deploy in the following order:
 
-* ia-case-notifcations / is-case-documents
+* ia-case-notifcations / ia-case-documents
 * ia-case-api
 
 It's okay to start from ia-case-api in some cases if there are not any new events (e.g. mostly refactoring). Try deploy the PR's so they are independent or at least there are no breaking changes.
