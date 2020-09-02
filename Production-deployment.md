@@ -63,4 +63,4 @@ We may need to check the pod logs in some cases.
 * Deploy notifications service first, then flux
 * Need to be sure notifications version is up-and-running in prod (~ 15min)
 * Flux change will then trigger prod restart (after ~ 5min)
-* In `cnp-flux-config` be sure to update the chart version in all 5 environments (under k8s folder): aat, demo, perftest, ithc, prod 
+* **Importatnt:** In `cnp-flux-config` be sure to update the chart version in all 5 environments (under k8s folder): aat, demo, perftest, ithc, prod 
