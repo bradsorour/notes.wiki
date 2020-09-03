@@ -73,7 +73,7 @@ In the _#aks-monitor-prod_ Slack channel you can run the `@BotKube get pods -n i
 
 In the _#rpe_ Slack channel, click the **Platform help request** shortcut to reach out to plaform engineering team.
 
-Example request ticket information:
+Example of information to include in request ticket:
 
 * prod-aks-01 cluster is out of sync
 * Issue Description: We have got notifications on #ia-tech channel about prod cluster being out of sync
