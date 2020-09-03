@@ -67,4 +67,4 @@ We may need to check the pod logs in some cases.
 
 ## Pod Monitoring
 
-In _#aks-monitor-prod_ Slack channel you can run the `@BotKube get pods -n ia` BotKube command to see the production pods.
+In the _#aks-monitor-prod_ Slack channel you can run the `@BotKube get pods -n ia` BotKube command to see the production pods.
