@@ -30,7 +30,7 @@ Always use "Squash and merge" for PR in GitHub and keep comments short.
 
 ### Green build
 
-Once build is green, check if everything is okay in _#ia-tech_ channel in Slack. Every 15 min there are some notifications is anything is wrong. For example, currently AAT K8 clusters be out-of-sync, in which case we need to reach out to platform engineering to investigate.
+Once build is green, check if everything is okay in _#ia-tech_ channel in Slack. Every 15 min there are some notifications if anything is wrong. For example, currently AAT K8 clusters be out-of-sync, in which case we need to reach out to platform engineering to investigate.
 
 We may need to check the pod logs in some cases.
 
