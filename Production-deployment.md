@@ -64,3 +64,7 @@ We may need to check the pod logs in some cases.
 * Need to be sure notifications version is up-and-running in prod (~ 15min)
 * Flux change will then trigger prod restart (after ~ 5min)
 * **Importatnt:** In cnp-flux-config be sure to update the chart version in all 5 environments (under k8s folder): _aat, demo, perftest, ithc, prod_ 
+
+## Pod Monitoring
+
+In _#aks-monitor-prod_ Slack channel you can run the `@BotKube get pods -n ia` BotKube command to see the production pods.
