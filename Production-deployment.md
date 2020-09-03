@@ -76,5 +76,5 @@ In the _#rpe_ Slack channel, click the **Platform help request** shortcut to rea
 Example of information to include in request ticket:
 
 * prod-aks-01 cluster is out of sync
-* Issue Description: We have got notifications on #ia-tech channel about prod cluster being out of sync
-* Analysis done so far: After deployment cluster 01 is out of sync. Cluster 00 is play and updated code version. We checked with BotKube that the pods haven't restarted for more than an hour.
+* **Issue Description:** We have got notifications on #ia-tech channel about prod cluster being out of sync
+* **Analysis done so far:** After deployment cluster 01 is out of sync. Cluster 00 is play and updated code version. We checked with BotKube that the pods haven't restarted for more than an hour.
