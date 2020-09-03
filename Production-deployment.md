@@ -68,3 +68,13 @@ We may need to check the pod logs in some cases.
 ## Pod Monitoring
 
 In the _#aks-monitor-prod_ Slack channel you can run the `@BotKube get pods -n ia` BotKube command to see the production pods.
+
+## Contacting Platform Engineering
+
+In the _#rpe_ Slack channel, click the **Platform help request** shortcut to reach out to plaform engineering team.
+
+Example request ticket information:
+
+* prod-aks-01 cluster is out of sync
+* Issue Description: We have got notifications on #ia-tech channel about prod cluster being out of sync
+* Analysis done so far: After deployment cluster 01 is out of sync. Cluster 00 is play and updated code version. We checked with BotKube that the pods haven't restarted for more than an hour.
