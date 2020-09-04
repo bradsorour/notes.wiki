@@ -7,6 +7,7 @@
 @here releasing <ticket number> for:
 * ia-case-notifications-api
 * ia-case-api
+* ia-ccd-definitions
 ```
 
 3. **Squash and merge** PR's in GitHub (according to merge order below) and check for green build in Jenkins
@@ -21,6 +22,7 @@ Typically we deploy in the following order:
 
 * ia-case-notifcations / ia-case-documents
 * ia-case-api
+* ia-ccd-definitions
 
 It's okay to start from ia-case-api in some cases if there are not any new events (e.g. mostly refactoring). Try deploy the PR's so they are independent or at least there are no breaking changes.
 
