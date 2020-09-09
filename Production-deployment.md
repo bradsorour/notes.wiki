@@ -26,6 +26,8 @@ Typically we deploy in the following order:
 
 It's okay to start from ia-case-api in some cases if there are not any new events (e.g. mostly refactoring). Try deploy the PR's so they are independent or at least there are no breaking changes.
 
+**Note:** Only one feature can be deployed at a time (as we only have one pipeline). Before merging another feature, please allow QA enough time to confirm everything is working with the most recently deployed feature.
+
 ### Squash and merge
 
 Always use "Squash and merge" for PR in GitHub and keep comments short.
