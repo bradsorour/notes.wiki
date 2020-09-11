@@ -52,7 +52,7 @@ We may need to check the pod logs in some cases.
 
 ## Troubleshooting
 
-* New events are okay. **If we change existing events** we need to check them carefully for breaking changes. IMPORTANT: Look for new fields int AsylumCaseFieldDefiition - check these against CCD definitions file. Read is okay. Should not write to asylum case as this can cause breaking changes.
+* New events are okay. **If we change existing events we need to check them carefully for breaking changes. IMPORTANT: Look for new fields int AsylumCaseFieldDefiition - check these against CCD definitions file. Read is okay. Should not write to asylum case as this can cause breaking changes.**
 * Same as above for CCD definitions
 * Sometimes when the build does not start automatically in Jenkins, there is a need to start the build manually using the "Build now" link in Jenkins
 * For viewing pod logs see [Using Containers in the Pipeline](https://tools.hmcts.net/confluence/display/CNP/Using+Containers+in+the+Pipeline#UsingContainersinthePipeline-GettingInformationaboutyourContainers)
