@@ -82,11 +82,7 @@ Script done, file is output.txt
 
 Find:
 
-`$ sudo lsof -i :8080` 
-
-or
-
-`lsof -nP -iTCP:8080 | grep LISTEN`
+`$ sudo lsof -i :8080` or `lsof -nP -iTCP:8080 | grep LISTEN`
 
 Kill:
 
