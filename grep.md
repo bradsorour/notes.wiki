@@ -87,3 +87,7 @@ Find:
 Kill:
 
 `$ sudo kill -9 <PID>`
+
+## Find errors in CCD logs
+
+`$ ./ccd compose logs | grep error`
