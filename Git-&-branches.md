@@ -324,3 +324,31 @@ Set using the following commands:
 and
 
 `$ git remote set-url --push git@github.com:bradsorour/rpx-xui-webapp.git`
+
+## Creating a new (main) branch from (master) local
+
+Create a new repository in GitHub by clicking `Repositories -> New` and copy the repository URL. Then run the following commands:
+
+`$ git init`
+
+`$ git add .`
+
+`$ git commit -m "initial commit"`
+
+`$ git remote add origin <name-of-copied-github-repository-url>`
+
+`$ git push origin main`
+
+If you get an error because `origin` is not available, you may have followed the incorrect order of Git configuration. You may have already added a 'git origin' to your .git configuration. You can change the remote origin in your Git configuration with the following line:
+
+`$ git remote set-url origin <name-of-copied-github-repository-url>`
+
+If you want to set main branch (instead of master)
+
+`$ git checkout -b main`
+
+`$ git push origin +main`
+
+`$ git branch -D master`
+
+`$ git push origin :master`
