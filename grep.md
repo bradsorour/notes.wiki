@@ -104,3 +104,8 @@ Type `ps -ax | grep <application name>` for example `ps -ax | grep Skype`
 ## To terminate (kill) a process
 
 Type `kill <PID>` for example `kill 40224`
+
+If there are issues with permissions, try the following:
+
+`sudo kill 40224` or `sudo kill -9 40224`
+
