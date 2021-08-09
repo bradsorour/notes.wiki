@@ -92,6 +92,7 @@ Kill:
 
 `$ ./ccd compose logs | grep error`
 
+
 ## To view all processes
 
 Type `ps -ax` at Terminal’s command prompt to list every process running
@@ -99,3 +100,7 @@ Type `ps -ax` at Terminal’s command prompt to list every process running
 ## To find a specific process
 
 Type `ps -ax | grep <application name>` for example `ps -ax | grep Skype`
+
+## To terminate (kill) a process
+
+Type `kill <PID>` for example `kill 40224`
