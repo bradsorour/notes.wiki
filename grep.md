@@ -91,3 +91,7 @@ Kill:
 ## Find errors in CCD logs
 
 `$ ./ccd compose logs | grep error`
+
+## To view all processes
+
+Type `ps -ax` at Terminal’s command prompt to list every process running
