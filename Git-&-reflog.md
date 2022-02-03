@@ -4,6 +4,10 @@ Use the following to see a compressed view of the log.
 
 `$ git log --format=online`
 
+or
+
+`git log -n 40 --oneline` to set the number of lines.
+
 Will display in the git log in the compressed format:
 
 ```
