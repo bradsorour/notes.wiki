@@ -352,3 +352,9 @@ If you want to set main branch (instead of master)
 `$ git branch -D master`
 
 `$ git push origin :master`
+
+## Merge an existing feature branch (called `static-page`) into your new feature branch
+
+`$ git merge --no-commit --squash origin/static-page`
+
+`$ git commit -m "Merge static-page"`
