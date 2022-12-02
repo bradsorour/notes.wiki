@@ -1,4 +1,3 @@
-
 ### Removing docker containers
 
 To stop all containers:
