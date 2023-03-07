@@ -39,7 +39,7 @@ E.g.,
 
 E.g., 
 
-`$ git checkout -b feature/autofill-input origin/feature/autofill-input`
+`$ git checkout -b feature/autofill origin/feature/autofill`
 
 ## Creating a new (remote) branch from local
 
