@@ -33,6 +33,13 @@ You can see all branches created by using:
 
 `$ git checkout -b test <name of remote>/test`
 
+E.g.,
+
+`$ git checkout -b test origin/test`
+
+E.g., 
+
+`$ git checkout -b feature/autofill-input origin/feature/autofill-input`
 
 ## Creating a new (remote) branch from local
 
