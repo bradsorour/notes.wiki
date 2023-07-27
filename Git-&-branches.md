@@ -72,8 +72,6 @@ Which will show :
 
   master_clean
 ```
-
-
 ## Add a new remote for your branch
 
 `$ git remote add [name_of_your_remote] [name_of_your_new_branch]`
